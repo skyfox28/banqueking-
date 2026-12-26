@@ -1,0 +1,33 @@
+{
+  "updated": "2026-12-26T00:29:50.617Z",
+  "fx": {
+    "USD": 1.0704,
+    "GBP": 0.8361,
+    "CHF": 0.9223,
+    "CAD": 1.5339,
+    "JPY": 172.8
+  },
+  "quotes": {
+    "CW8.PA": {
+      "price": 717.21,
+      "prev": 712.73,
+      "currency": "EUR",
+      "name": "Amundi MSCI World Swap UCITS ET",
+      "time": "2026-12-24T13:00:09.000Z"
+    },
+    "AAPL": {
+      "price": 345.67,
+      "prev": 342.43,
+      "currency": "USD",
+      "name": "Apple Inc.",
+      "time": "2026-12-24T18:00:01.000Z"
+    },
+    "NVDA": {
+      "price": 141.83,
+      "prev": 140.81,
+      "currency": "USD",
+      "name": "NVIDIA Corporation",
+      "time": "2026-12-24T18:00:00.000Z"
+    }
+  }
+}
